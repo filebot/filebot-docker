@@ -3,7 +3,7 @@ FROM ubuntu:26.04
 LABEL maintainer="Reinhard Pointner <rednoah@filebot.net>"
 
 
-ENV FILEBOT_VERSION="5.3.0"
+ENV FILEBOT_VERSION="5.3.1"
 
 
 RUN set -eux \

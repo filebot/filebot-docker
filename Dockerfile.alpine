@@ -3,9 +3,9 @@ FROM openjdk:17-alpine
 LABEL maintainer="Reinhard Pointner <rednoah@filebot.net>"
 
 
-ENV FILEBOT_VERSION="5.3.0"
+ENV FILEBOT_VERSION="5.3.1"
 ENV FILEBOT_URL="https://get.filebot.net/filebot/FileBot_$FILEBOT_VERSION/FileBot_$FILEBOT_VERSION-portable.tar.xz"
-ENV FILEBOT_SHA256="633d798a917607051b4f61be37b5ad923457050708c7e7eea99c09957583b575"
+ENV FILEBOT_SHA256="6e1376a0b4f205bff565194ce9131183b8c0fb0279ebcf6cff9c714f22820083"
 
 ENV FILEBOT_HOME="/opt/filebot"
 
