@@ -3,9 +3,9 @@ FROM rednoah/filebot
 LABEL maintainer="Reinhard Pointner <rednoah@filebot.net>"
 
 
-ENV FILEBOT_NODE_VERSION="0.4.8.1"
+ENV FILEBOT_NODE_VERSION="0.5.0"
 ENV FILEBOT_NODE_URL="https://github.com/filebot/filebot-node/releases/download/$FILEBOT_NODE_VERSION/filebot-node_$FILEBOT_NODE_VERSION.tar.xz"
-ENV FILEBOT_NODE_SHA256="5ca37c10fc3fb40ee41b91aa5e7955e09724c9e1beeedbd62f07b650abe31e39"
+ENV FILEBOT_NODE_SHA256="c7309312c848f0ebdfc545337c78659e4800834b3056d85488902d2c568a42c8"
 
 
 ENV FILEBOT_NODE_HOME="/opt/filebot-node"
