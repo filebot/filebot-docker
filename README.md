@@ -113,7 +113,7 @@ volumes:
 
 ## filebot-watcher
 
-The [`filebot-watcher`](https://github.com/filebot/filebot-docker/blob/master/watcher/opt/bin/filebot-watcher) command-line tool watches a given folder and executes the [amc script](https://www.filebot.net/amc.html) on newly added files. Please read the [manual](https://www.filebot.net/forums/viewtopic.php?t=13038) for details and watch the [video tutorial](https://www.youtube.com/watch?v=AjP-ci9Cx5Q) to see it in action.
+The [`filebot-watcher`](https://github.com/filebot/filebot-docker/blob/master/watcher/opt/bin/filebot-watcher) command-line tool watches a given folder and executes the [amc script](https://www.filebot.net/amc.html) on newly added files. Please read the [manual](https://forum.filebot.net/viewtopic.php?t=13038) for details and watch the [video tutorial](https://www.youtube.com/watch?v=AjP-ci9Cx5Q) to see it in action.
 
 ```bash
 docker run --rm -it -v "data:/data" -v "$PWD:/volume1" rednoah/filebot:watcher /volume1/input --output /volume1/output
@@ -166,7 +166,7 @@ volumes:
   data:
     name: filebot-application-data
 ```
-Please read [How do I run the FileBot Desktop application on my Synology NAS or QNAP NAS?](https://www.filebot.net/forums/viewtopic.php?t=14884) for detailed setup instructions for `Synology NAS` and `QNAP NAS` devices.
+Please read [How do I run the FileBot Desktop application on my Synology NAS or QNAP NAS?](https://forum.filebot.net/viewtopic.php?t=14884) for detailed setup instructions for `Synology NAS` and `QNAP NAS` devices.
 
 ![Xpra Remote Desktop (native client)](https://github.com/filebot/docs/raw/master/screenshots/docker-xpra-win.avif)
 ![Xpra Remote Desktop (HTML5 client)](https://github.com/filebot/docs/raw/master/screenshots/docker-xpra-web.avif)
