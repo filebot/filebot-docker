@@ -51,7 +51,7 @@ volumes:
 FileBot Node allows you to call the [amc script](https://www.filebot.net/amc.html) via a simple web interface.
 
 ```bash
-docker run --rm -it -v "data:/data" -v "$PWD:/volume1" -p 5452:5452 rednoah/filebot:node
+docker run --rm -it -v "data:/data" -v "$PWD:/volume1" -e FILEBOT_NODE_AUTH=BASIC -e FILEBOT_NODE_AUTH_USER=YOUR_USERNAME -e FILEBOT_NODE_AUTH_PASS=YOUR_PASSWORD -p 5452:5452 rednoah/filebot:node
 ```
 
 ```yml
@@ -68,6 +68,10 @@ services:
       - /path/to/files:/volume1
     ports:
       - 5452:5452
+    environment:
+      - FILEBOT_NODE_AUTH=BASIC
+      - FILEBOT_NODE_AUTH_USER=YOUR_USERNAME
+      - FILEBOT_NODE_AUTH_PASS=YOUR_PASSWORD
 volumes:
   data:
     name: filebot-application-data
