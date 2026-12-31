@@ -19,4 +19,18 @@ if [ -f "$FILEBOT_NODE_DATA/environment.sh" ]; then
 fi
 
 
+# check for configuration issues
+if [ "$FILEBOT_NODE_AUTH" == "NONE" || "$FILEBOT_NODE_AUTH_USER" == "YOUR_USERNAME" || "$FILEBOT_NODE_AUTH_PASS" == "YOUR_PASSWORD" ]; then
+echo "
+\033[38;5;196m
+	!!! YOU ARE RUNNING FILEBOT NODE WITHOUT AUTHENTICATION !!!
+
+	!!! UNAUTHENTICATED REMOTE COMMAND EXECUTION MAY BE POSSIBLE VIA THE LOCAL NETWORK OR CROSS-SITE SCRIPTING ATTACKS !!!
+
+	Please add \`-e FILEBOT_NODE_AUTH=BASIC -e FILEBOT_NODE_AUTH_USER=YOUR_USERNAME -e FILEBOT_NODE_AUTH_PASS=YOUR_PASSWORD\` to your \`docker\` command to enable password protection.
+\033[0m
+"
+fi
+
+
 exec node --no-deprecation "/opt/filebot-node/server/app.js"
